@@ -1,4 +1,5 @@
 Welcome to the Camera_Vehicle wiki!
 <hr>
 <p>
-[[Next Pages|Dual Motor HDrive]]<br>
+<H1>Pages</H1>
+[[Control Motors|Dual Motor HDrive]]<br>
