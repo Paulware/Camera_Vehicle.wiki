@@ -1,0 +1,1 @@
+The Dual Motor HDrive is used to control 2 motors using pwm pulses
