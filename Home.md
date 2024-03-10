@@ -1,4 +1,5 @@
-Welcome to the Camera_Vehicle wiki!
+Welcome to the Camera_Vehicle wiki!<br>
+Please check out the project that this is based on: [[Random Nerds CAM Robot|https://randomnerdtutorials.com/esp32-cam-car-robot-web-server/]]<br>
 <hr>
 <h1>Parts</h1>
 <ul>
