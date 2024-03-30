@@ -1,11 +1,3 @@
-Here is the code <br>
-  Use Settings: <br>
-<ul>
-  <li>#define BOARD_HAS_PSRAM</li>
-  <li>Partition Scheme: Huge</li>
-  <li>#define CAMERA_MODEL_WROVER_KIT</li>
-</ul>
-<pre>
 /*********
   Rui Santos
   Complete instructions at https://RandomNerdTutorials.com/esp32-cam-projects-ebook/
@@ -27,12 +19,12 @@ Here is the code <br>
 #include "esp_http_server.h"
 
 // Replace with your network credentials
-const char* ssid = "Your SSID";
-const char* password = "Your Password";
+const char* ssid = "iPhone"; // "RedOak";
+const char* password = "hello?6ce"; // "polite770balloon";
 
 #define PART_BOUNDARY "123456789000000000000987654321"
 
-#define BOARD_HAS_PSRAM
+//#define BOARD_HAS_PSRAM
 #define CAMERA_MODEL_WROVER_KIT
 //#define CAMERA_MODEL_AI_THINKER
 //#define CAMERA_MODEL_M5STACK_PSRAM
@@ -425,13 +417,15 @@ void setup() {
     config.jpeg_quality = 12;
     config.fb_count = 1;
   }
-  
+
+  Serial.println ( "Camera Init" );
   // Camera init
   esp_err_t err = esp_camera_init(&config);
   if (err != ESP_OK) {
     Serial.printf("Camera init failed with error 0x%x", err);
     return;
   }
+  Serial.println ( "Wifi connect..." );
   // Wi-Fi connection
   WiFi.begin(ssid, password);
   while (WiFi.status() != WL_CONNECTED) {
@@ -451,4 +445,3 @@ void setup() {
 void loop() {
   
 }
-</pre>
