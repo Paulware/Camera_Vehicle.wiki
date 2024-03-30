@@ -1,6 +1,7 @@
 Welcome to the Camera_Vehicle wiki!<br>
 Please check out the project that this is based on: [[Random Nerds CAM Robot|https://randomnerdtutorials.com/esp32-cam-car-robot-web-server/]]<br>
 This project will add infra-red emitters and change to mecanum wheels<br>
+[[Install instructions|https://drive.google.com/drive/mobile/folders/1QGnJ-AGEsM8O2Brwz9tGsl7_k-aP_ChV?usp=sharing&pli=1]]<br>
 <hr>
 <h1>Parts</h1>
 <ul>
