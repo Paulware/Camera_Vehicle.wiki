@@ -18,7 +18,6 @@
 #include "soc/soc.h"             // disable brownout problems
 #include "soc/rtc_cntl_reg.h"    // disable brownout problems
 #include "esp_http_server.h"
-</pre>
 
 
 // Replace with your network credentials
@@ -448,3 +447,4 @@ void setup() {
 void loop() {
   
 }
+</pre>
