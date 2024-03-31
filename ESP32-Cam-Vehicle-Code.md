@@ -1,3 +1,4 @@
+<pre>
 /*********
   Rui Santos
   Complete instructions at https://RandomNerdTutorials.com/esp32-cam-projects-ebook/
@@ -17,6 +18,8 @@
 #include "soc/soc.h"             // disable brownout problems
 #include "soc/rtc_cntl_reg.h"    // disable brownout problems
 #include "esp_http_server.h"
+</pre>
+
 
 // Replace with your network credentials
 const char* ssid = "iPhone"; // "RedOak";
