@@ -5,12 +5,12 @@ This project will add infra-red emitters and change to mecanum wheels<br>
 <hr>
 <h1>Parts</h1>
 <ul>
-<li>[[esp32 on amazon|https://www.amazon.com/dp/B0CJJHXD1W?ref=ppx_yo2ov_dt_b_product_details&th=1]]</li>
+<li>[[esp32 on amazon|https://www.amazon.com/dp/B09BC5CNHM?ref=ppx_yo2ov_dt_b_product_details&th=1]]</li>
 <li>[[car|https://www.amazon.com/dp/B0CBRBCFMZ?ref=ppx_yo2ov_dt_b_product_details&th=1]] (it would be nice to fabricate the aluminum frame)</li>
 <li>[[TBD Printed Circuit Board |ESP32 CAM Vehicle PCB]]</li>
 </ul>
 <h1>Curiculum</h1>
-<li>Day 1 load software on  [[esp32|https://www.amazon.com/dp/B0CJJHXD1W?ref=ppx_yo2ov_dt_b_product_details&th=1]]<br>
+<li>Day 1 load software on  [[esp32|https://www.amazon.com/dp/B09BC5CNHM?ref=ppx_yo2ov_dt_b_product_details&th=1]]<br>
     This will allow you to view the camera from a phone on a wifi network</li>
 <p>
 <H1>Pages</H1>
