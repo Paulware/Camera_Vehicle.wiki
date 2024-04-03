@@ -6,7 +6,7 @@ This project will add infra-red emitters and change to mecanum wheels<br>
 <h1>Parts</h1>
 <ul>
 <li>[[esp32 on amazon|https://www.amazon.com/dp/B0CJJHXD1W?ref=ppx_yo2ov_dt_b_product_details&th=1]]</li>
-<li>[[car|https://www.amazon.com/dp/B0CBRBCFMZ?ref=ppx_yo2ov_dt_b_product_details&th=1]]</li>
+<li>[[car|https://www.amazon.com/dp/B0CBRBCFMZ?ref=ppx_yo2ov_dt_b_product_details&th=1]] (it would be nice to fabricate the aluminum frame)</li>
 <li>[[TBD Printed Circuit Board |ESP32 CAM Vehicle PCB]]</li>
 </ul>
 <p>
