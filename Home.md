@@ -11,15 +11,16 @@ This project will add infra-red emitters and change to mecanum wheels<br>
 <li>[[Dual Motor H-Bridge|https://www.amazon.com/dp/B0C5JCF5RS?psc=1&ref=ppx_yo2ov_dt_b_product_details]] $2.50</li>
 </ul>
 <h1>Curiculum</h1>
-<li>Day 1 load software on  [[esp32|https://www.amazon.com/dp/B09BC5CNHM?ref=ppx_yo2ov_dt_b_product_details&th=1]]<br>
-    This will allow you to view the camera from a phone on a wifi network</li>
-<li>Day 2 assemble the mecanum [[car|https://www.amazon.com/dp/B0CBRBCFMZ?ref=ppx_yo2ov_dt_b_product_details&th=1]]<li>
-<li>Day 3 assemble the [Dual Motor H-Bridge|https://www.amazon.com/dp/B0C5JCF5RS?psc=1&ref=ppx_yo2ov_dt_b_product_details]] and power supply</li>
-<li>Day 4 test drive the mecanum car using iPhone or Android, hook up motors correctly</li>
-<li>Day 5 test out the arduino led emitter/receiver</li>
-<li>Day 6 integrate the mecanum car with led emitter/receiver</li>
-<li>Day 7 ? hook led emitter into router software running on raspberry pi?</li>
-</ul>
+<Table border="2px solid">
+<tr><th>Day</th><th>Part</th><th>Description</th></tr>
+<tr><td>1</td><td>[[esp32|https://www.amazon.com/dp/B09BC5CNHM?ref=ppx_yo2ov_dt_b_product_details&th=1]]</td><td>Load Software to allow you to view the camera from a phone on a wifi network</td></tr>
+<tr><td>2</td><td>[[car|https://www.amazon.com/dp/B0CBRBCFMZ?ref=ppx_yo2ov_dt_b_product_details&th=1]]</td><td>Assemble</td></tr>
+<tr><td>3</td><td>[Dual Motor H-Bridge|https://www.amazon.com/dp/B0C5JCF5RS?psc=1&ref=ppx_yo2ov_dt_b_product_details]] and power supply</td><td>Assembly</td></tr>
+<tr><td>4</td><Td>car</td><td>Final motor wiring and testing</td></tr>
+<Tr><td>5</td><td>Infra-red emitter and receiver</td><td>Connect the emitter/receiver</td></tr>
+<tr><td>6</td><td>Test mecanum car with led emitter/receiver</td></tr>
+<Tr><Td>7?</td><td>Integrate ir infra-red emitter with network server running on a raspberry pi</td></tr>
+</table>
 <p>
 <H1>Pages</H1>
 [[Code|ESP32 Cam Vehicle Code]]<br>
