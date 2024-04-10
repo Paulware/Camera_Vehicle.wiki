@@ -26,6 +26,7 @@ This project will add infra-red emitters and change to mecanum wheels<br>
 <Table border="2px solid">
 <tr><th>Issue</th><th>Description</th><th>Solution</th></tr>
 <tr><td>Video Lag</td><td>When viewing the screen from a browser, significant lag is observed</td><td>Create a hotspot on your phone, have the esp32 log in to the hotspot, view the camera by opening a browser on your phone and typing in the ip-address of the esp32 (visible on the serial stream)</td></tr>
+<Tr><td>h-bridge incorrect output</td><td>Check digital inputs are correctly connected</td><td>When the pwm outputs from the esp32 are not connected correctly to the h-bridge, output of the h-bridge is incorrect</td></tr>
 </table>
 <H1>Pages</H1>
 [[Code|ESP32 Cam Vehicle Code]]<br>
