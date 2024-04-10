@@ -22,6 +22,11 @@ This project will add infra-red emitters and change to mecanum wheels<br>
 <Tr><Td>7?</td><td>Integrate ir infra-red emitter with network server running on a raspberry pi</td></tr>
 </table>
 <p>
+<h1>TroubleShooting</h1>
+<Table border="2px solid">
+<tr><th>Issue</th><th>Description</th><th>Solution</th></tr>
+<tr><td>Video Lag</td><td>When viewing the screen from a browser, significant lag is observed</td><td>Create a hotspot on your phone, have the esp32 log in to the hotspot, view the camera by opening a browser on your phone and typing in the ip-address of the esp32 (visible on the serial stream)</td></tr>
+</table>
 <H1>Pages</H1>
 [[Code|ESP32 Cam Vehicle Code]]<br>
 [[Control Motors|Dual Motor HDrive]]<br>
